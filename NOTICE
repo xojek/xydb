@@ -1,0 +1,23 @@
+xyDB 
+
+Copyright 2026 Xojek Contributors (https://xojek.org)
+This product is maintained and distributed by Xojek (https://github.com/xojek)
+under the terms of the Xojek Public License, Version 1.0 (XPL 1.0), available
+in the LICENSE file and at https://xojek.org/licenses/XPL-1.0.
+
+UPSTREAM ATTRIBUTION
+
+This software includes original code derived from kubehandler:
+https://github.com/gojekfarm/kubehandler
+Copyright (c) Gojek (PT Aplikasi Karya Anak Bangsa / PT GoTo Gojek Tokopedia Tbk)
+The original upstream portions of kubehandler were licensed under the Apache
+License, Version 2.0 (see LICENSE-APACHE). All modifications, enhancements,
+and new files created by Xojek Contributors are governed by the Xojek Public
+License, Version 1.0 (XPL 1.0).
+
+TRADEMARK NOTICE
+
+"Xojek", "Xojeker", and the Xojek logo are trademarks of Xojek. As set forth
+in Section 2.3 of XPL 1.0, this license grants rights to the source code only
+and does not grant permission to use Xojek trademarks on modified forks without
+prior written authorization.
